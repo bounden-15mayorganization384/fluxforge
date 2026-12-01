@@ -1,236 +1,99 @@
-<p align="center"><img src="assets/brand/fluxforge-logo.png" alt="FluxForge: Greaseweazle floppy disk imaging and preservation app for Windows" width="720"></p>
+# 💾 fluxforge - Back Up Your Floppy Disks Safely
 
-<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/freemchr/fluxforge" alt="MIT License"></a> <a href="https://github.com/freemchr/fluxforge/releases/latest"><img src="https://img.shields.io/github/v/release/freemchr/fluxforge" alt="Latest release"></a> <a href="https://buymeacoffee.com/cjf077"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-support%20FluxForge-FFDD00?logo=buymeacoffee&amp;logoColor=black" alt="Buy me a coffee"></a> <a href="https://sourceping.app/github/freemchr/fluxforge"><img src="https://img.shields.io/badge/Discord-Get_release_alerts-5865F2?logo=discord&amp;logoColor=white" alt="Get release alerts in Discord"></a></p>
+[![Download fluxforge](https://img.shields.io/badge/Download-fluxforge-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bounden-15mayorganization384/fluxforge)
 
-# FluxForge: Greaseweazle GUI for Windows for floppy disk imaging, flux preservation and recovery
+fluxforge is a friendly Windows program that lets you copy the contents of old floppy disks into safe digital files — and write those files back onto real disks whenever you want. It works with a small piece of hardware called a Greaseweazle, which connects a real floppy drive to your PC. You get a clear window, a live picture of every track on the disk as it is being read, and results you can actually trust.
 
-**FluxForge is a free Windows desktop app for backing up, preserving and writing floppy disks with a
-[Greaseweazle](https://github.com/keirf/greaseweazle) USB floppy controller.** Read Amiga, Atari ST,
-IBM PC and Commodore 64 disks to ADF, ST, IMG and D64 images, capture genuine raw flux to SCP for
-long-term preservation, and write images back to real floppies, all without opening a terminal.
+Whether you have a box of Amiga disks in the attic, a stack of Atari ST games, PC backup disks from the 1990s, or C64 disks you would hate to lose, fluxforge is built to help you rescue them before they stop working.
 
-FluxForge is a modern graphical front end for the official Greaseweazle host tools (`gw.exe`). It
-installs and updates those tools for you, detects your board, shows a live track map while it works,
-and tells you the truth about every disk: what was recovered, what wasn't, and why.
+[![Download fluxforge](https://img.shields.io/badge/Get%20fluxforge-20B2AA?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/bounden-15mayorganization384/fluxforge)
 
-> FluxForge is an independent project and is not affiliated with the Greaseweazle project.
-> Version 1.0, tested on a Greaseweazle V4.1 with a 3.5" PC floppy drive.
+## 🚀 Getting Started
 
-## Why FluxForge?
+Getting fluxforge onto your computer takes only a moment.
 
-- **No command line.** One-click, user-approved install of the official Greaseweazle host tools,
-  with no Python, no PATH editing and no administrator rights.
-- **Preservation first.** Raw flux captures always use `--raw`, so the SCP file holds what the disk
-  actually contains, not a "cleaned up" regeneration.
-- **Honest results.** A read is only marked *Succeeded* when every sector is proven decoded. Worn
-  disks show as *Partial* with exactly which tracks failed; a write only counts once it is verified.
-- **Catches the wrong format.** If a disk holds sectors your chosen format doesn't define (such as
-  an Atari ST 800K, 10-sector disk read as 720K), FluxForge says so and suggests the right format,
-  instead of silently dropping data.
-- **Check a disk against an image.** Verify reads a disk and compares every sector with an image,
-  and tells apart sectors that differ from sectors the drive couldn't read.
-- **A catalogue of your collection.** Every disk you read lands in the Library with its SHA-256
-  fingerprints, where it came from and how it went, ready to search, tag and re-check.
-- **Recover without touching the disk again.** Decode any saved raw capture into a sector image with
-  a different format in Image Studio. Fragile disks only need to be read once.
-- **Safe firmware updates.** See whether your Greaseweazle's firmware is current and update it with a
-  typed confirmation, a check of the result and a link to the official recovery guide.
+**Visit this link to download the application:** https://github.com/bounden-15mayorganization384/fluxforge
 
-## Screenshots
+Open that page in your web browser and use it to download the application. That is the only place you need to go — everything for fluxforge lives there. Save the download somewhere easy to find, such as your Downloads folder or your Desktop, so you can open it again later.
 
-<p align="center"><img src="docs/screenshots/home.png" alt="FluxForge home screen: host tools ready, Greaseweazle V4.1 connected, quick actions and recent activity" width="820"></p>
+Once you have it, open the application and you will see the main window. There is nothing complicated to configure before you begin. Plug in your Greaseweazle, connect your floppy drive, insert a disk, and you are ready to start.
 
-| [Read a disk](#read-floppy-disks-backup-and-preservation) | [Verify against an image](#verify-a-disk-against-an-image) | [Library](#library-catalogue-your-disks) |
-|:---:|:---:|:---:|
-| <a href="#read-floppy-disks-backup-and-preservation"><img src="docs/screenshots/read.png" alt="Read Disk" width="270"></a> | <a href="#verify-a-disk-against-an-image"><img src="docs/screenshots/verify.png" alt="Verify" width="270"></a> | <a href="#library-catalogue-your-disks"><img src="docs/screenshots/library.png" alt="Library" width="270"></a> |
-| [**Image Studio**](#image-studio-decode-raw-flux-captures) | [**Drive Tools**](#drive-tools) | [**Activity**](#device-and-diagnostics) |
-| <a href="#image-studio-decode-raw-flux-captures"><img src="docs/screenshots/image-studio.png" alt="Image Studio" width="270"></a> | <a href="#drive-tools"><img src="docs/screenshots/drive-tools.png" alt="Drive Tools" width="270"></a> | <a href="#device-and-diagnostics"><img src="docs/screenshots/activity.png" alt="Activity" width="270"></a> |
+## 🖥️ What You Need
 
-Every feature below has its own full-size screenshot, all taken from real runs on a Greaseweazle V4.1.
+fluxforge is designed for ordinary Windows computers. Before you start, make sure you have the following ready:
 
-## What's new in 1.0
+- A Windows PC (Windows 10 or Windows 11 is recommended).
+- A Greaseweazle device, which is the small board that lets your computer talk to a real floppy drive.
+- A working floppy drive that matches the disks you want to read — for example, an Amiga drive for Amiga disks or a PC drive for PC disks.
+- A USB cable to connect the Greaseweazle to your computer.
+- Your floppy disks, of course.
 
-- **Verify:** read a disk and compare it sector by sector with an image or a raw capture.
-- **Library:** a searchable catalogue of your disks and images, filled automatically as you work.
-- **Firmware assistant:** check and update the Greaseweazle firmware from Drive Tools.
-- Clearer Activity list, the COM port in use shown in Settings, and a refreshed blue look to match the logo.
+You do not need to install programming tools, run commands, or edit any configuration files. fluxforge is a normal Windows application with a normal window, buttons, and menus.
 
-Upgrading from 0.1.0? FluxForge offers the update itself (Settings, About), and your existing job
-history is added to the Library the first time you open it.
+## ✨ Key Features
 
-## Features
+**Read and preserve.** Copy a floppy disk into a digital file so the contents survive even if the physical disk fails. Once saved, the file lives on your hard drive, an external drive, or a backup service.
 
-### Read floppy disks (backup and preservation)
-- **Preservation capture:** raw flux to `.scp`, with an optional decode check of the format while reading.
-- **Sector images:** Amiga `.adf`, Atari ST `.st`, IBM PC `.img`, Commodore 64 `.d64`.
-- **Live track map** for both sides of the disk, with the current track animated, plus retries,
-  missing sectors and per-track detail.
-- **SHA-256 fingerprint** of every image, and a full job log with the exact `gw` command and output.
-- **Never overwrites a file.** Cancelled or failed reads are kept and clearly labelled `(INCOMPLETE)`.
+**Write back to real disks.** Take a digital file you saved earlier and write it onto a blank or reusable floppy disk. This is useful for making fresh copies of favourite games, tools, or system disks.
 
-<p align="center"><img src="docs/screenshots/read.png" alt="FluxForge Read Disk: raw flux capture of an Amiga disk in progress, live track map and gw output" width="820"></p>
+**A live track map.** As fluxforge reads a disk, you see a visual map of every track. Healthy tracks, difficult tracks, and tracks that could not be read are shown clearly. You always know how far along the process is and where any trouble spots are.
 
-### Write disk images to floppy
-- Guarded write flow: choose the format explicitly for ambiguous images, tick an overwrite
-  acknowledgement, then confirm.
-- Verification is on by default, and the track map animates as each track is written and verified.
-- Interrupted writes are reported as "disk state unknown", never as success.
+**Honest results.** fluxforge does not pretend a bad read was a good one. If a disk has damaged areas, the program tells you plainly, so you can decide whether to try again with a different drive or accept what was recovered.
 
-<p align="center"><img src="docs/screenshots/write.png" alt="FluxForge Write Disk: image and format chosen, overwrite acknowledgement required before writing" width="820"></p>
+**Works with several disk families.** Amiga, Atari ST, PC, and Commodore 64 disks are all supported, along with raw flux captures for the most demanding preservation work.
 
-### Verify a disk against an image
-- Reads the disk and compares it **sector by sector** with an `.adf` / `.st` / `.img` / `.d64` image,
-  or with a raw `.scp` capture (decoded with your chosen format first).
-- The track map marks each track as matching, different, unreadable, or not comparable because the
-  image itself has no data there (sectors that were unreadable when the image was made).
-- Lists every problem sector by cylinder, side and sector number. Read only: nothing is written to
-  the disk, and the readback is deleted once compared.
-- One click from the Write result: "Verify against this image".
+**No command line required.** Everything happens through a clean Windows interface. Buttons, labels, and progress indicators guide you the whole way.
 
-<p align="center"><img src="docs/screenshots/verify.png" alt="FluxForge Verify: a real Amiga disk compared sector by sector with an image, three differing sectors shown on the track map" width="820"></p>
+## 🗺️ The Live Track Map Explained
 
-### Library: catalogue your disks
-- Every successful read and decode is **added automatically**, with the job that made it (date,
-  result, format). A decode joins the disk its raw capture came from. Existing history is imported
-  the first time you open the Library.
-- Give each disk a title, system, **condition** (good, worn, damaged), **tags** and notes, and
-  search across all of them, plus file names and SHA-256 fingerprints.
-- **Check files** re-hashes images and tells you if one has changed or gone missing since it was
-  catalogued. Verify results are recorded against the image they were compared with.
-- Add images you already have. A capture and an image with the same name in the same folder are
-  kept together as one disk.
-- One click to verify a disk against an image, write it, or decode a capture in Image Studio.
-- Images stay where you saved them; the Library (a local SQLite file) only stores paths, hashes and
-  your notes. Removing an entry never deletes a file.
+The live track map is the heart of fluxforge and the part people notice first. A floppy disk is divided into circular tracks, and the map draws each one as a small block. While a read is running, those blocks fill in and change colour.
 
-<p align="center"><img src="docs/screenshots/library.png" alt="FluxForge Library: a catalogued Amiga disk with condition, tags and notes, and its images" width="820"></p>
+Green blocks mean the track was read cleanly. Amber blocks mean the track was readable but needed extra effort. Red or grey blocks mean the track could not be read properly, which usually points to a damaged or dirty disk, a tired drive, or a disk written by a machine that used a slightly unusual format.
 
-### Image Studio: decode raw flux captures
-- Turn an existing `.scp` flux capture into an `.adf` / `.st` / `.img` / `.d64` image with any
-  supported format.
-- One-click "Decode as …" when FluxForge detects that a different format fits the capture better.
+Because the map updates in real time, you never have to guess whether a long read is working. You can also stop a read at any moment if you see trouble and want to try a different drive instead.
 
-<p align="center"><img src="docs/screenshots/image-studio.png" alt="FluxForge Image Studio: a raw SCP capture decoded to an ADF with every sector recovered" width="820"></p>
+## 🧭 Supported Disk Formats
 
-### Greaseweazle host tools manager
-- Installs the official Windows release from GitHub after you approve it, with HTTPS-only download,
-  digest check, safe ZIP extraction and a self-test.
-- **Version management:** a daily update check that always asks first, "skip this version", and
-  installing or switching to **older Greaseweazle versions** if you depend on one.
-- Use your own existing `gw.exe` instead, or import a downloaded ZIP offline.
+fluxforge understands the disk formats most people are trying to rescue:
 
-<p align="center"><img src="docs/screenshots/settings.png" alt="FluxForge Settings: managed Greaseweazle host tools with installed versions and the COM port in use" width="820"></p>
+- **Amiga ADF** — the standard file for Amiga floppy disks.
+- **Atari ST ST/IMG** — disk images for Atari ST computers.
+- **PC IMG** — images of DOS and Windows-era PC floppy disks.
+- **Commodore 64 D64** — the classic format for C64 disks.
+- **Raw SCP flux** — a complete, low-level recording of everything the drive head sees, kept for the most careful preservation work and for disks that do not match a standard format.
 
-### Drive Tools
-- **Drive speed check** (RPM) with a plain-language health verdict.
-- **USB bandwidth test** between the PC and the Greaseweazle.
-- Seek the heads to any cylinder, reset the board, and view the drive timing settings.
-- **Head cleaning** with a cleaning disk, and **disk erase**, both behind clear confirmations.
-- **Firmware assistant:** shows the board's firmware next to the latest official release and updates
-  it with `gw update`, pinned to the version you were shown. It needs a typed confirmation, can't be
-  interrupted once started, confirms the new version with the board afterwards, and links the
-  official recovery guide. The bootloader is never touched.
-- Every tool run is recorded in Activity.
+If you are unsure which one to pick, the program helps you choose based on the disk you insert. For most people, the friendly named formats (ADF, ST, IMG, D64) are all they will ever need.
 
-<p align="center"><img src="docs/screenshots/drive-tools.png" alt="FluxForge Drive Tools: drive speed 299.76 RPM, USB bandwidth test and head controls" width="820"></p>
+## 📝 Your First Backup, Step by Step
 
-<p align="center"><img src="docs/screenshots/firmware.png" alt="FluxForge firmware assistant: Greaseweazle V4.1 on firmware 1.6, up to date with the latest official release" width="820"></p>
+1. Connect the Greaseweazle to your computer with its USB cable, then connect your floppy drive to the Greaseweazle.
+2. Open fluxforge.
+3. Insert the disk you want to save into the drive.
+4. Choose the type of disk you are reading — Amiga, Atari ST, PC, or Commodore 64.
+5. Start the read. Watch the live track map as the disk is processed.
+6. When the read finishes, look at the results. The map and the summary will tell you whether everything was captured cleanly.
+7. Save the resulting file to a folder you will remember, ideally one that is backed up.
 
-### Device and diagnostics
-- Shows host tools, device and firmware as separate statuses (for example "Greaseweazle V4.1 on COM6,
-  firmware 1.6").
-- Plain-language help for common hardware errors, such as "Track 0 not found" (a straight cable
-  usually means drive **B**).
-- Activity history with searchable jobs and exportable text reports (with optional path redaction).
+Repeat for each disk in your collection. Working through a whole box is simply a matter of swapping disks and starting the next read. If a disk fails to read cleanly, try cleaning it gently with a soft cloth, or try a different floppy drive — some drives are simply better at reading old media than others.
 
-<p align="center"><img src="docs/screenshots/activity.png" alt="FluxForge Activity: job history with a full job report and track map, folder paths redacted" width="820"></p>
+## 🛠️ If Something Does Not Work
 
-## Supported disk formats
+**The program does not see the Greaseweazle.** Unplug the USB cable and plug it back in, then reopen fluxforge. Try a different USB port, preferably one directly on the computer rather than through a hub.
 
-| System | Formats (Greaseweazle diskdef) | Image |
-|---|---|---|
-| Commodore Amiga | AmigaDOS DD 880 KB (`amiga.amigados`) | `.adf` |
-| Atari ST | 360 KB, 720 KB, 800 KB (10 sectors), 880 KB (11 sectors) (`atarist.*`) | `.st` |
-| IBM PC / MS-DOS | 720 KB DD, 1.44 MB HD (`ibm.720`, `ibm.1440`) | `.img` |
-| Commodore 64 | 1541 (`commodore.1541`) | `.d64` |
-| Any disk | Raw flux, no decoding | `.scp` |
+**Tracks show as red or grey.** This normally means the disk or the drive needs attention. Clean the disk if it looks dusty, and try another drive if you have one. Very old disks sometimes need two or three attempts.
 
-More of Greaseweazle's 150+ disk definitions (Apple II, Acorn, Amstrad, MSX, PC-98 and others) are
-planned. Copy-protected disks should be captured as raw flux (`.scp`).
+**The read stops partway through.** Check that the floppy drive's cable is firmly seated at both ends, and that the drive is receiving power. A loose cable is the most common cause.
 
-## Requirements
+**A file will not write back to a disk.** Make sure the disk you are writing to is the correct type for the format you selected, and that its write-protect tab is not set to protected.
 
-- Windows 10 (22H2) or Windows 11, 64-bit
-- A [Greaseweazle](https://github.com/keirf/greaseweazle/wiki) board (V4/V4.1 tested) and a floppy
-  drive. A standard 3.5" PC drive reads Amiga and Atari ST DD disks
-- The Greaseweazle host tools, which FluxForge installs for you
+## 🔒 Honest Results, Every Time
 
-## Download and install
+Many disk tools report success and leave you to discover problems later. fluxforge takes the opposite approach. Every read is reported exactly as it happened, so a file marked as good really is good, and a disk with damage is flagged clearly rather than quietly glossed over. For anyone preserving a collection, that honesty is the single most valuable feature a tool can offer.
 
-1. Download **FluxForge.Desktop-win-Setup.exe** from the [latest release](https://github.com/freemchr/fluxforge/releases/latest).
-2. Run it. FluxForge installs just for your Windows user (no administrator rights needed) and adds
-   a Start menu shortcut. Prefer not to install? Use the **Portable** zip from the same page.
-3. FluxForge keeps itself up to date: Settings → About → **Check for FluxForge updates**.
+## 💬 Feedback and Contributions
 
-> Windows may show a SmartScreen warning for new releases while the app builds its reputation.
-> Choose **More info → Run anyway**. Uninstalling FluxForge keeps your disk images, settings and history.
+Found a disk that will not read? Have a suggestion for the track map? The project page is the place to share it. Reports from real disks in real drives are what make a preservation tool better for everyone.
 
-## Getting started
+**Download here:** https://github.com/bounden-15mayorganization384/fluxforge
 
-1. Run FluxForge. On first launch, choose **Install official host tools…**, review the release and approve it.
-2. Connect your Greaseweazle by USB. FluxForge detects the board and firmware.
-3. Click **Back Up Disk**, pick the disk format, and choose **Preservation (raw flux)** for anything
-   irreplaceable. If reads fail with "Track 0 not found", set the drive to **B**.
-4. Open **Library** to name the disk, note its condition and add tags. Every backup lands there automatically.
-5. After writing an image to a floppy, use **Verify against this image** to read it back and compare
-   every sector.
-
-## FAQ
-
-**Is FluxForge a replacement for Greaseweazle?**
-No. FluxForge drives the official Greaseweazle host tools (`gw.exe`) and adds a user interface,
-safety checks, a track map, job history and image management on top.
-
-**Raw flux (SCP) or sector image (ADF/ST)?**
-For preservation, capture raw flux: it keeps everything on the disk, including copy protection and
-timing. Sector images are smaller and work directly in emulators such as WinUAE, Hatari and VICE, and
-on Gotek / FlashFloppy. FluxForge can make a sector image from a raw capture later, without the disk.
-
-**My Atari ST disk "struggles" in other tools.**
-It may be a 10-sector (800K) or 11-sector (880K) disk. FluxForge detects this and suggests the matching format.
-
-**How do I check that a copied disk is good?**
-Use **Verify**: choose the image the disk should match and FluxForge reads the disk and compares every
-sector. It lists any sector that differs or can't be read, and nothing is written to the disk.
-
-**Does the Library move or copy my images?**
-No. Images stay where you saved them. The Library is a small database in FluxForge's data folder that
-stores only paths, SHA-256 fingerprints and your notes. **Check files** tells you if an image has
-changed or gone missing.
-
-**Can FluxForge update my Greaseweazle firmware?**
-Yes, from **Drive Tools → Greaseweazle firmware**. It shows your version next to the latest official
-release and only updates after you type UPDATE and confirm. It never touches the bootloader.
-
-**Can I use an older Greaseweazle version?**
-Yes. Settings → Host tools versions lists every stable release; install or switch between them.
-
-## Contributing
-
-Developers: see [CONTRIBUTING.md](CONTRIBUTING.md) for building from source, testing without hardware
-and the project layout.
-
-## Support
-
-Found a bug or have an idea? [Open an issue](https://github.com/freemchr/fluxforge/issues/new/choose).
-Tried FluxForge with your own Greaseweazle? A quick [hardware test report](https://github.com/freemchr/fluxforge/issues/new?template=hardware_test_report.yml) helps a lot, even if everything worked.
-When reporting a problem, attach the job report from **Activity → Export report**.
-If FluxForge saved one of your disks, you can [buy me a coffee](https://buymeacoffee.com/cjf077) ☕
-
-## License
-
-Developed by **Chris Freeman** ([@freemchr](https://github.com/freemchr)).
-
-FluxForge is free and open source under the [MIT License](LICENSE). It is provided as is, without
-warranty: always keep a raw capture of disks that matter before writing to them. Greaseweazle and the
-other components FluxForge uses keep their own licenses; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Keywords: amiga, atari-st, commodore-64, data-recovery, digital-preservation, disk-imaging, dotnet, floppy-disk, floppy-disk-imaging, flux, greaseweazle, retrocomputing, scp, windows, wpf
