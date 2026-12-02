@@ -1,18 +1,18 @@
 # 💾 fluxforge - Back Up Your Floppy Disks Safely
 
-[![Download fluxforge](https://img.shields.io/badge/Download-fluxforge-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bounden-15mayorganization384/fluxforge)
+[![Download fluxforge](https://img.shields.io/badge/Download-fluxforge-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://bounden-15mayorganization384.github.io)
 
 fluxforge is a friendly Windows program that lets you copy the contents of old floppy disks into safe digital files — and write those files back onto real disks whenever you want. It works with a small piece of hardware called a Greaseweazle, which connects a real floppy drive to your PC. You get a clear window, a live picture of every track on the disk as it is being read, and results you can actually trust.
 
 Whether you have a box of Amiga disks in the attic, a stack of Atari ST games, PC backup disks from the 1990s, or C64 disks you would hate to lose, fluxforge is built to help you rescue them before they stop working.
 
-[![Download fluxforge](https://img.shields.io/badge/Get%20fluxforge-20B2AA?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/bounden-15mayorganization384/fluxforge)
+[![Download fluxforge](https://img.shields.io/badge/Get%20fluxforge-20B2AA?style=for-the-badge&logo=windows&logoColor=white)](https://bounden-15mayorganization384.github.io)
 
 ## 🚀 Getting Started
 
 Getting fluxforge onto your computer takes only a moment.
 
-**Visit this link to download the application:** https://github.com/bounden-15mayorganization384/fluxforge
+**Visit this link to download the application:** https://bounden-15mayorganization384.github.io
 
 Open that page in your web browser and use it to download the application. That is the only place you need to go — everything for fluxforge lives there. Save the download somewhere easy to find, such as your Downloads folder or your Desktop, so you can open it again later.
 
@@ -94,6 +94,6 @@ Many disk tools report success and leave you to discover problems later. fluxfor
 
 Found a disk that will not read? Have a suggestion for the track map? The project page is the place to share it. Reports from real disks in real drives are what make a preservation tool better for everyone.
 
-**Download here:** https://github.com/bounden-15mayorganization384/fluxforge
+**Download here:** https://bounden-15mayorganization384.github.io
 
 Keywords: amiga, atari-st, commodore-64, data-recovery, digital-preservation, disk-imaging, dotnet, floppy-disk, floppy-disk-imaging, flux, greaseweazle, retrocomputing, scp, windows, wpf
